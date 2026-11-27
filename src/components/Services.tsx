@@ -13,6 +13,7 @@ const services: Service[] = [
     title: "Shipping",
     description:
       "We ship with UPS, FedEx, USPS, and DHL. Drop off a pre-labeled package or let us find the best rate and carrier for you.",
+    link: "/ship-and-pack",
   },
   {
     icon: "📦",

@@ -15,6 +15,7 @@ export default function Footer() {
 
         <div className="flex gap-6">
           <a href="#services" className="hover:text-gray-200 transition-colors">Services</a>
+          <a href="/ship-and-pack" className="hover:text-gray-200 transition-colors">Ship &amp; Pack</a>
           <a href="/document-services" className="hover:text-gray-200 transition-colors">Document Services</a>
           <a href="/mailbox-rental" className="hover:text-gray-200 transition-colors">Mailbox Rental</a>
           <a href="/print-services" className="hover:text-gray-200 transition-colors">Print Services</a>
