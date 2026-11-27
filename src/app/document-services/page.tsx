@@ -4,9 +4,34 @@ import Footer from "@/components/Footer";
 import StickyCTA from "@/components/StickyCTA";
 
 export const metadata: Metadata = {
-  title: "Document Services | Copy, Print, Scan & Fax",
+  title: "Document Services | Copy, Scan, Fax & Laminating in Winchester, VA",
   description:
     "Professional document services in Winchester, VA. Black & white and color copies, scanning, faxing, laminating, binding, and large-format printing. Walk in — no appointment needed.",
+  keywords: [
+    "document services Winchester VA",
+    "copy services Winchester VA",
+    "scanning services Winchester VA",
+    "fax services Winchester VA",
+    "laminating Winchester VA",
+    "binding services Winchester VA",
+    "color copies Winchester VA",
+    "black and white copies Winchester VA",
+    "large format printing Winchester VA",
+    "document copying Winchester VA",
+    "scan to email Winchester VA",
+    "copy shop Winchester VA",
+    "notary Winchester VA",
+    "document center Winchester VA",
+  ],
+  alternates: {
+    canonical: "https://winchesterpackandship.com/document-services",
+  },
+  openGraph: {
+    title: "Document Services | Copy, Scan, Fax & Laminating in Winchester, VA",
+    description:
+      "Copies, scanning, faxing, laminating, and binding in Winchester, VA. Walk in — no appointment needed.",
+    url: "https://winchesterpackandship.com/document-services",
+  },
 };
 
 const services = [
