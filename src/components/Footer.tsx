@@ -17,6 +17,7 @@ export default function Footer() {
           <a href="#services" className="hover:text-gray-200 transition-colors">Services</a>
           <a href="/document-services" className="hover:text-gray-200 transition-colors">Document Services</a>
           <a href="/mailbox-rental" className="hover:text-gray-200 transition-colors">Mailbox Rental</a>
+          <a href="/print-services" className="hover:text-gray-200 transition-colors">Print Services</a>
           <a href="#about" className="hover:text-gray-200 transition-colors">About</a>
           <a href="#contact" className="hover:text-gray-200 transition-colors">Contact</a>
         </div>

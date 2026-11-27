@@ -27,6 +27,7 @@ const services: Service[] = [
     title: "Printing",
     description:
       "Documents, labels, photos, flyers, and more. Black & white or full color — we handle all your printing needs quickly and affordably.",
+    link: "/print-services",
   },
   {
     icon: "📄",
