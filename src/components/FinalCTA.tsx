@@ -13,8 +13,8 @@ export default function FinalCTA() {
           Walk In Today. Done in Minutes.
         </h2>
         <p className="text-gray-400 text-lg max-w-xl mx-auto">
-          No appointment needed. We compare every carrier, pack your items
-          properly, and get them out the door — all in one stop.
+          No appointment needed. We find the best shipping option for you, pack
+          your items properly, and get them out the door — all in one stop.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">

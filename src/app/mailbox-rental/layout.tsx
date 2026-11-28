@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Mailbox Rental | Private Mailbox & Real Street Address in Winchester, VA",
   description:
-    "Rent a secure private mailbox in Winchester, VA. Get a real street address, accept packages from all carriers, and check mail on your schedule. Monthly, quarterly, and annual plans available.",
+    "Rent a secure private mailbox in Winchester, VA. Get a real street address, accept packages from all major delivery services, and check mail on your schedule. Monthly, quarterly, and annual plans available.",
   keywords: [
     "mailbox rental Winchester VA",
     "private mailbox Winchester VA",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "real street address mailbox Winchester",
     "secure mailbox rental Winchester VA",
     "business mailbox rental Winchester VA",
-    "accept packages from all carriers Winchester",
+    "accept packages Winchester VA",
     "mailbox services Winchester VA",
     "rent a mailbox Winchester VA",
     "personal mailbox Winchester VA",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mailbox Rental | Private Mailbox & Street Address in Winchester, VA",
     description:
-      "Secure private mailbox rental with a real street address in Winchester, VA. Accept packages from all carriers. Monthly, quarterly, and annual plans.",
+      "Secure private mailbox rental with a real street address in Winchester, VA. Accept packages from all major delivery services. Monthly, quarterly, and annual plans.",
     url: "https://winchesterpackandship.com/mailbox-rental",
   },
 };

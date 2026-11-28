@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Local & family owned shipping store in Winchester, VA. Authorized UPS, FedEx, USPS & DHL drop-off. Professional packing, printing, private mailbox rental, and package drop-off services. Drop off by 3 PM — ships today.",
+    "Local & family owned shipping store in Winchester, VA. Professional packing, printing, private mailbox rental, and shipping services. Drop off by 3 PM — ships today.",
 
   keywords: [
     "shipping services Winchester VA",
@@ -31,9 +31,8 @@ export const metadata: Metadata = {
     "package drop-off Winchester VA",
     "printing services Winchester VA",
     "business cards Winchester VA",
-    "USPS shipping Winchester VA",
-    "UPS drop off Winchester VA",
-    "FedEx drop off Winchester VA",
+    "shipping services Winchester VA",
+    "package drop-off Winchester VA",
     "professional packing services Winchester VA",
     "document services Winchester VA",
     "notary services Winchester VA",
@@ -68,7 +67,7 @@ export const metadata: Metadata = {
     siteName: "Winchester Pack & Ship",
     title: "Winchester Pack & Ship | Shipping, Printing & Mailbox Services",
     description:
-      "Authorized UPS, FedEx & USPS shipping in Winchester, VA. Custom packing, printing, and mailbox services. Drop off by 3 PM, ships today.",
+      "Local shipping, packing, printing, and mailbox services in Winchester, VA. Drop off by 3 PM — ships today.",
     images: [
       {
         url: "/logo.png",
@@ -83,7 +82,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Winchester Pack & Ship | Shipping & Printing in Winchester, VA",
     description:
-      "Authorized UPS, FedEx & USPS drop-off. Custom packing, printing, and mailbox services in Winchester, VA.",
+      "Local shipping, packing, printing, and mailbox services in Winchester, VA. Walk in — no appointment needed.",
     images: ["/logo.png"],
   },
 

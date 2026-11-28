@@ -3,13 +3,13 @@ const guarantees = [
     icon: "🛡️",
     title: "We Pack It, We Back It",
     description:
-      "If we pack your shipment and it arrives damaged, we handle the carrier claim for you — start to finish. No runaround.",
+      "If we pack your shipment and it arrives damaged, we handle the claim for you — start to finish. No runaround.",
   },
   {
     icon: "💰",
     title: "Best Rate, Every Time",
     description:
-      "We compare UPS, FedEx, and USPS for every shipment. You see every price. You pick the best one. No guessing, no overpaying.",
+      "We find the best shipping option for every package. You see every price. You pick the best one. No guessing, no overpaying.",
   },
   {
     icon: "⚡",

@@ -23,8 +23,8 @@ export default function About() {
             </p>
             <p className="text-gray-600 leading-relaxed dark:text-zinc-400">
               Whether you need a private mailbox rental, professional packing services,
-              a UPS or FedEx drop-off, or same-day USPS and DHL shipping — our
-              experienced staff will make sure your items arrive safely and on time.
+              or same-day shipping — our experienced staff will make sure your items
+              arrive safely and on time.
             </p>
             <a
               href="#contact"
@@ -37,7 +37,7 @@ export default function About() {
           {/* Right — what we offer */}
           <div className="space-y-3">
             {[
-              { icon: "📦", title: "UPS · FedEx · USPS · DHL", desc: "Authorized drop-off for all major carriers. We compare rates so you get the best deal." },
+              { icon: "📦", title: "Shipping & Drop-Off", desc: "Domestic and international shipping options. We help you find the best rate and service level." },
               { icon: "🎁", title: "Professional Packing", desc: "Fragile, oversized, odd-shaped — we pack it right the first time." },
               { icon: "📬", title: "Private Mailbox Rental", desc: "A real street address for your home or business, with package acceptance." },
               { icon: "🖨️", title: "Print, Copy & Document Services", desc: "Copies, scanning, faxing, laminating, binding — walk in, no appointment needed." },

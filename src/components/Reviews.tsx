@@ -1,7 +1,7 @@
 const reviews = [
   {
     stars: 5,
-    text: "Came in with a fragile guitar that needed to be shipped across the country. They packed it perfectly and compared three carriers for me. Saved about $30 and it arrived without a scratch.",
+    text: "Came in with a fragile guitar that needed to be shipped across the country. They packed it perfectly and found me the best rate. Saved about $30 and it arrived without a scratch.",
     author: "James T.",
     detail: "Local customer",
   },
@@ -31,7 +31,7 @@ const reviews = [
   },
   {
     stars: 5,
-    text: "As a small business owner I ship weekly. Having one place that does packing, printing, and UPS/FedEx/USPS saves me at least two hours every week. Worth every penny.",
+    text: "As a small business owner I ship weekly. Having one place that does packing, printing, and shipping saves me at least two hours every week. Worth every penny.",
     author: "Angela P.",
     detail: "Small business owner",
   },

@@ -4,20 +4,20 @@ import { useState } from "react";
 
 const faqs = [
   {
-    q: "Which carriers do you ship with?",
-    a: "We are authorized partners for UPS, FedEx, and USPS. We compare rates across all three carriers for every shipment so you get the best price and fastest delivery time — no need to visit three separate locations.",
+    q: "What shipping options do you offer?",
+    a: "We offer a full range of domestic and international shipping services — from economy ground options to overnight express. Bring your item in and we'll find the best rate and delivery speed for your needs.",
   },
   {
     q: "Can you pack my items for me?",
-    a: "Absolutely. We carry boxes, bubble wrap, packing peanuts, and custom crating materials. Our team professionally packs fragile, oversized, and odd-shaped items every day. If it breaks in transit after we pack it, the carrier claim is on us.",
+    a: "Absolutely. We carry boxes, bubble wrap, packing peanuts, and custom crating materials. Our team professionally packs fragile, oversized, and odd-shaped items every day. If it breaks in transit after we pack it, we handle the claim for you.",
   },
   {
     q: "How much does shipping cost?",
-    a: "Rates depend on the carrier, weight, dimensions, and destination. Bring your item in and we'll show you exact prices from UPS, FedEx, and USPS side by side. There's no charge to get a quote.",
+    a: "Rates depend on the service level, weight, dimensions, and destination. Bring your item in and we'll show you your options with exact pricing. There's no charge to get a quote.",
   },
   {
     q: "How does mailbox rental work?",
-    a: "You get a real street address, not a PO Box. You can accept packages from all carriers including UPS, FedEx, and USPS. We notify you when mail arrives. Plans start monthly with no long-term contracts required.",
+    a: "You get a real street address, not a PO Box. You can accept packages from all major delivery services. We notify you when mail arrives. Plans start monthly with no long-term contracts required.",
   },
   {
     q: "What printing services do you offer?",

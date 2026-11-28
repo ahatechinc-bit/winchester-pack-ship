@@ -1,15 +1,15 @@
 const pains = [
   {
     emoji: "🤔",
-    title: "Which Carrier Is Cheapest?",
+    title: "Shipping Feels Complicated",
     description:
-      "You check UPS online, then FedEx, then USPS. The prices are different every time. You end up guessing — and overpaying.",
+      "Too many options, too many sites, too many price comparisons. You end up guessing — and overpaying.",
   },
   {
     emoji: "📦",
     title: "Damaged & No Recourse",
     description:
-      "You packed it yourself, it arrived broken, and now you're stuck fighting a carrier claim with no help. Time and money down the drain.",
+      "You packed it yourself, it arrived broken, and now you're on your own. Time and money down the drain.",
   },
   {
     emoji: "🚗",
@@ -47,7 +47,7 @@ export default function Problem() {
 
         <p className="mt-10 text-center text-base font-semibold text-amber-600 dark:text-amber-400">
           We built Winchester Pack &amp; Ship to fix all of this. One store.
-          Every service. Every carrier. Done right.
+          Every service. One stop. Done right.
         </p>
       </div>
     </section>

@@ -7,9 +7,9 @@ const steps = [
   },
   {
     number: "2",
-    title: "We Pack It & Compare Every Carrier",
+    title: "We Pack It & Find the Best Rate",
     description:
-      "We professionally pack your item, then compare rates across UPS, FedEx, and USPS side by side. You see every price and pick the best option.",
+      "We professionally pack your item, then find the best shipping option for your budget and timeline. You see every price and pick what works for you.",
   },
   {
     number: "3",

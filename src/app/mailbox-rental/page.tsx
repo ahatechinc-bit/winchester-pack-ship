@@ -12,7 +12,7 @@ const inputClass =
 
 const perks = [
   { icon: "📮", title: "Real Street Address", desc: "Use our address as your own — accepted by banks, Amazon, and government agencies." },
-  { icon: "📦", title: "Accept Any Carrier", desc: "Packages from UPS, FedEx, USPS, DHL and more held safely until you pick up." },
+  { icon: "📦", title: "Accept Any Delivery", desc: "Packages from all major delivery services held safely until you pick up." },
   { icon: "🔒", title: "Secure & Private", desc: "Your mail stays locked in your personal box. No more missed deliveries." },
   { icon: "🔔", title: "Package Notifications", desc: "We'll let you know when something arrives so you never miss a delivery." },
 ];
@@ -76,7 +76,7 @@ export default function MailboxRentalPage() {
               Your Own Private Mailbox<br className="hidden sm:block" /> in Winchester, VA
             </h1>
             <p className="text-gray-600 text-lg leading-relaxed max-w-xl mx-auto">
-              A real street address, secure mail storage, and package acceptance from every carrier — all in one convenient location.
+              A real street address, secure mail storage, and package acceptance from all major delivery services — all in one convenient location.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
               <a href="#inquiry"

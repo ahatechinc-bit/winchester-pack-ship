@@ -20,7 +20,7 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Winchester Pack & Ship",
   description:
-    "Authorized UPS, FedEx, and USPS shipping center in Winchester, VA. Custom packing, printing, and mailbox services.",
+    "Local shipping, packing, printing, and mailbox services in Winchester, VA. We find the best shipping option for every package.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://winchesterpackandship.com",
   telephone: "+15406947447",
   email: "info@winchesterpackandship.com",
@@ -56,12 +56,12 @@ const localBusinessSchema = {
     "@type": "OfferCatalog",
     name: "Shipping & Business Services",
     itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "UPS Shipping" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "FedEx Shipping" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "USPS Shipping" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Shipping Services" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Packing" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Printing Services" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Mailbox Rental" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Document Services" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business Services" } },
     ],
   },
   aggregateRating: {
@@ -80,10 +80,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Which carriers do you ship with?",
+      name: "What shipping options do you offer?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We are authorized partners for UPS, FedEx, and USPS. We compare rates across all three carriers for every shipment so you get the best price and fastest delivery time — no need to visit three separate locations.",
+        text: "We offer a full range of domestic and international shipping services — from economy ground options to overnight express. Bring your item in and we'll find the best rate and delivery speed for your needs.",
       },
     },
     {
@@ -91,7 +91,7 @@ const faqSchema = {
       name: "Can you pack my items for me?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Absolutely. We carry boxes, bubble wrap, packing peanuts, and custom crating materials. Our team professionally packs fragile, oversized, and odd-shaped items every day. If it breaks in transit after we pack it, the carrier claim is on us.",
+        text: "Absolutely. We carry boxes, bubble wrap, packing peanuts, and custom crating materials. Our team professionally packs fragile, oversized, and odd-shaped items every day. If it breaks in transit after we pack it, we handle the claim for you.",
       },
     },
     {
@@ -99,7 +99,7 @@ const faqSchema = {
       name: "How much does shipping cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Rates depend on the carrier, weight, dimensions, and destination. Bring your item in and we'll show you exact prices from UPS, FedEx, and USPS side by side. There's no charge to get a quote.",
+        text: "Rates depend on the service level, weight, dimensions, and destination. Bring your item in and we'll show you your options with exact pricing. There's no charge to get a quote.",
       },
     },
     {
@@ -107,7 +107,7 @@ const faqSchema = {
       name: "How does mailbox rental work?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "You get a real street address, not a PO Box. You can accept packages from all carriers including UPS, FedEx, and USPS. We notify you when mail arrives. Plans start monthly with no long-term contracts required.",
+        text: "You get a real street address, not a PO Box. You can accept packages from all major delivery services. We notify you when mail arrives. Plans start monthly with no long-term contracts required.",
       },
     },
     {

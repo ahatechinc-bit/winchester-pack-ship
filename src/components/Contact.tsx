@@ -164,7 +164,7 @@ export default function Contact() {
                     <label htmlFor="service" className="text-xs font-medium text-gray-400 uppercase tracking-wide">Service *</label>
                     <select id="service" name="service" required className={inputClass}>
                       <option value="">Select a service…</option>
-                      <option value="shipping">Shipping (UPS / FedEx / USPS)</option>
+                      <option value="shipping">Shipping</option>
                       <option value="packing">Custom Packing</option>
                       <option value="printing">Printing</option>
                       <option value="mailbox">Mailbox Services</option>
