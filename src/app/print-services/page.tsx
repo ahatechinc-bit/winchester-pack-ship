@@ -265,7 +265,7 @@ export default function PrintServicesPage() {
               </a>
             </div>
             <p className="text-xs text-gray-500 pt-2">
-              2261 Valley Ave, Winchester, VA 22601 &nbsp;·&nbsp; Mon–Fri 10am–7pm &nbsp;·&nbsp; Sat 10am–4pm
+              2261 Valley Ave, Winchester, VA 22601 &nbsp;·&nbsp; Mon–Fri 10am–6pm &nbsp;·&nbsp; Sat 10am–2pm
             </p>
           </div>
         </section>

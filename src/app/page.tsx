@@ -23,7 +23,7 @@ const localBusinessSchema = {
     "Local shipping, packing, printing, and mailbox services in Winchester, VA. We find the best shipping option for every package.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://winchesterpackandship.com",
   telephone: "+15406947447",
-  email: "info@winchesterpackandship.com",
+  email: "hello@winchesterpackandship.com",
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",
@@ -43,13 +43,13 @@ const localBusinessSchema = {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "10:00",
-      closes: "19:00",
+      closes: "18:00",
     },
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Saturday"],
       opens: "10:00",
-      closes: "16:00",
+      closes: "14:00",
     },
   ],
   hasOfferCatalog: {
@@ -123,7 +123,7 @@ const faqSchema = {
       name: "What are your hours?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We're open Monday through Friday 10 AM to 7 PM, and Saturday 10 AM to 4 PM. We are closed on Sundays.",
+        text: "We're open Monday through Friday 10 AM to 6 PM, and Saturday 10 AM to 2 PM. We are closed on Sundays.",
       },
     },
     {

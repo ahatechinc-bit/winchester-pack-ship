@@ -69,9 +69,9 @@ export default function Contact() {
               {[
                 { icon: "📍", label: "Address", value: "2261 Valley Ave\nWinchester, VA 22601", href: "https://www.google.com/maps/dir/?api=1&destination=2261+Valley+Ave,+Winchester,+VA+22601" },
                 { icon: "📞", label: "Phone", value: "(540) 694-7447\n540-694-SHIP", href: "tel:+15406947447" },
-                { icon: "✉️", label: "Email", value: "admin@winchesterpackandship.com", href: "mailto:admin@winchesterpackandship.com" },
+                { icon: "✉️", label: "Email", value: "hello@winchesterpackandship.com", href: "mailto:hello@winchesterpackandship.com" },
                 { icon: "📠", label: "eFax", value: "(540) 694-3094", href: null },
-                { icon: "🕐", label: "Hours", value: "Mon – Fri  10am – 7pm\nSat  10am – 4pm  ·  Sun  Closed", href: null },
+                { icon: "🕐", label: "Hours", value: "Mon – Fri  10am – 6pm\nSat  10am – 2pm  ·  Sun  Closed", href: null },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3">
                   <span className="text-base mt-0.5 shrink-0">{item.icon}</span>
@@ -97,7 +97,7 @@ export default function Contact() {
                 <span className="text-lg">📞</span>
                 <span className="text-[10px] font-semibold text-zinc-950">Call</span>
               </a>
-              <a href="mailto:admin@winchesterpackandship.com"
+              <a href="mailto:hello@winchesterpackandship.com"
                 className="flex flex-col items-center gap-1 rounded-xl bg-navy-800 border border-navy-700 py-3 text-center hover:border-amber-400 transition-colors">
                 <span className="text-lg">✉️</span>
                 <span className="text-[10px] font-semibold text-zinc-200">Email</span>

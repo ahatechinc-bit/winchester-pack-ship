@@ -86,14 +86,14 @@ export default function ComingSoon() {
                 📞 (540) 694-7447
               </a>
               <a
-                href="mailto:admin@winchesterpackandship.com"
+                href="mailto:hello@winchesterpackandship.com"
                 className="rounded-full border border-navy-200 px-6 py-3 text-sm font-semibold text-gray-700 hover:border-gray-400 hover:text-navy-900 transition-colors dark:border-navy-700 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:text-white"
               >
                 ✉️ Send us an email
               </a>
             </div>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
-              Mon – Fri 10am–7pm &nbsp;·&nbsp; Sat 10am–4pm &nbsp;·&nbsp; Winchester, VA
+              Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 10am–2pm &nbsp;·&nbsp; Winchester, VA
             </p>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
               📍 2261 Valley Ave, Winchester, VA 22601
@@ -103,7 +103,7 @@ export default function ComingSoon() {
           {/* Mobile-only address + hours */}
           <div className="sm:hidden space-y-1">
             <p className="text-xs text-gray-400 dark:text-zinc-500">
-              Mon – Fri 10am–7pm &nbsp;·&nbsp; Sat 10am–4pm
+              Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 10am–2pm
             </p>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
               📍 2261 Valley Ave, Winchester, VA 22601
@@ -121,7 +121,7 @@ export default function ComingSoon() {
           📞 Call Us
         </a>
         <a
-          href="mailto:admin@winchesterpackandship.com"
+          href="mailto:hello@winchesterpackandship.com"
           className="flex-1 rounded-full bg-amber-400 py-3 text-sm font-semibold text-zinc-950 text-center hover:bg-amber-300 transition-colors"
         >
           ✉️ Email Us
