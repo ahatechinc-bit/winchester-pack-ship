@@ -32,27 +32,19 @@ export default function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-navy-200 bg-white/90 backdrop-blur-sm dark:border-navy-700 dark:bg-navy-950/90">
       <div className="mx-auto max-w-6xl px-6 py-2 flex items-center justify-between">
 
-        {/* Logo + name */}
-        <a href="/" className="flex items-center gap-3" aria-label="Winchester Pack & Ship — Home">
+        {/* Logo */}
+        <a href="/" className="flex items-center gap-2.5" aria-label="Winchester Pack & Ship — Home">
           <Image
-            src="/logo.png"
+            src="/logo.webp"
             alt="Winchester Pack & Ship logo"
-            width={88}
-            height={88}
+            width={80}
+            height={80}
             className="object-contain shrink-0"
             priority
           />
-          <div className="flex flex-col leading-tight">
-            <span className="text-2xl font-extrabold text-navy-900 dark:text-white tracking-tight">
-              Winchester
-            </span>
-            <span className="text-base font-bold text-amber-600 dark:text-amber-400 tracking-tight">
-              Pack &amp; Ship
-            </span>
-            <span className="mt-0.5 inline-flex items-center gap-1 text-[10px] font-semibold text-red-600 uppercase tracking-wide">
-              🏡 Local & Family Owned
-            </span>
-          </div>
+          <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-semibold text-red-600 uppercase tracking-wide">
+            🏡 Local &amp; Family Owned
+          </span>
         </a>
 
         {/* Desktop nav */}
