@@ -24,9 +24,14 @@ export default function Footer() {
           <a href="#contact" className="hover:text-gray-200 transition-colors">Contact</a>
         </div>
 
-        <p className="text-xs text-gray-500">
-          © {new Date().getFullYear()} Winchester Pack &amp; Ship. All rights reserved.
-        </p>
+        <div className="flex flex-col items-center sm:items-end gap-1">
+          <p className="text-xs text-gray-500">
+            © {new Date().getFullYear()} Winchester Pack &amp; Ship. All rights reserved.
+          </p>
+          <a href="/privacy" className="text-xs text-gray-500 hover:text-gray-300 transition-colors underline underline-offset-2">
+            Privacy Policy
+          </a>
+        </div>
       </div>
     </footer>
   );
