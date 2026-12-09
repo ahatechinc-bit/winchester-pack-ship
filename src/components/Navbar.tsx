@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import OpenBadge from "./OpenBadge";
+import NowOpenBanner from "./NowOpenBanner";
 
 const serviceLinks = [
   { label: "Ship & Pack",         href: "/ship-and-pack" },
@@ -31,6 +32,7 @@ export default function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 border-b border-navy-200 bg-white/90 backdrop-blur-sm dark:border-navy-700 dark:bg-navy-950/90">
+      <NowOpenBanner />
       <div className="mx-auto max-w-6xl px-6 py-2 flex items-center justify-between">
 
         {/* Logo */}
