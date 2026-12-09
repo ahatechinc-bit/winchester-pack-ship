@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
+import OpenBadge from "./OpenBadge";
 
 const serviceLinks = [
   { label: "Ship & Pack",         href: "/ship-and-pack" },
@@ -45,6 +46,7 @@ export default function Navbar() {
           <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-semibold text-red-600 uppercase tracking-wide">
             🏡 Local &amp; Family Owned
           </span>
+          <OpenBadge />
         </a>
 
         {/* Desktop nav */}
