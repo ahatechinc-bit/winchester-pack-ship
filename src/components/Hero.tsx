@@ -89,12 +89,12 @@ export default function Hero() {
         </div>
 
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
-          Ship & Print{" "}
-          <span className="text-amber-400">Anything</span>
+          Pack, Ship, Print &amp; More{" "}
+          <span className="text-amber-400">in Winchester, VA</span>
         </h1>
 
         <p className="text-lg sm:text-xl text-white/80 max-w-xl mx-auto leading-relaxed">
-          Your local Winchester store for shipping, professional packing, printing, and private mailbox rental — fast, safe, and hassle-free.
+          Helpful local service for shipping, packing, private mailboxes, printing, and everyday document needs — all at one welcoming neighborhood shop.
         </p>
 
         <p className="text-sm text-white/50 italic">
