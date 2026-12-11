@@ -13,7 +13,7 @@ export default function Footer() {
           </span>
         </div>
 
-        <div className="flex gap-6">
+        <div className="flex flex-wrap gap-x-5 gap-y-2 justify-center">
           <a href="#services" className="hover:text-gray-200 transition-colors">Services</a>
           <a href="/ship-and-pack" className="hover:text-gray-200 transition-colors">Ship &amp; Pack</a>
           <a href="/document-services" className="hover:text-gray-200 transition-colors">Document Services</a>

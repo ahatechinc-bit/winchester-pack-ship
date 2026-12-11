@@ -42,7 +42,7 @@ export default function Navbar() {
             alt="Winchester Pack & Ship logo"
             width={80}
             height={80}
-            className="object-contain shrink-0"
+            className="object-contain shrink-0 w-14 h-14 sm:w-20 sm:h-20"
             priority
           />
           <span className="hidden sm:inline-flex items-center gap-1 text-[10px] font-semibold text-red-600 uppercase tracking-wide">
