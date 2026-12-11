@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="py-24 px-6 border-t border-navy-200 bg-navy-50 dark:border-navy-700 dark:bg-navy-950">
@@ -34,22 +36,15 @@ export default function About() {
             </a>
           </div>
 
-          {/* Right — what we offer */}
-          <div className="space-y-3">
-            {[
-              { icon: "📦", title: "Shipping & Drop-Off", desc: "Domestic and international shipping options. We help you find the best rate and service level." },
-              { icon: "🎁", title: "Professional Packing", desc: "Fragile, oversized, odd-shaped — we pack it right the first time." },
-              { icon: "📬", title: "Private Mailbox Rental", desc: "A real street address for your home or business, with package acceptance." },
-              { icon: "🖨️", title: "Print, Copy & Document Services", desc: "Copies, scanning, faxing, laminating, binding — walk in, no appointment needed." },
-            ].map((item) => (
-              <div key={item.title} className="flex items-start gap-4 rounded-2xl border border-navy-200 bg-white px-5 py-4 dark:border-navy-700 dark:bg-navy-900">
-                <span className="text-2xl shrink-0 mt-0.5">{item.icon}</span>
-                <div>
-                  <p className="text-sm font-semibold text-navy-900 dark:text-white">{item.title}</p>
-                  <p className="text-xs text-gray-500 dark:text-zinc-400 mt-0.5 leading-relaxed">{item.desc}</p>
-                </div>
-              </div>
-            ))}
+          {/* Right — team photo */}
+          <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-square lg:aspect-auto lg:h-[520px]">
+            <Image
+              src="/images/team.webp"
+              alt="The Winchester Pack & Ship team — local & family owned"
+              fill
+              className="object-cover object-top"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
           </div>
         </div>
       </div>
