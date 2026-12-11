@@ -1,9 +1,9 @@
 const pains = [
   {
-    emoji: "🤔",
-    title: "Shipping Feels Complicated",
+    emoji: "🤝",
+    title: "Not Sure Where to Start? We'll Help.",
     description:
-      "Too many options, too many sites, too many price comparisons. You end up guessing — and overpaying.",
+      "Tell us what you're sending and when it needs to arrive. We'll explain the available options and prices so you can choose what works for you.",
   },
   {
     emoji: "📦",
@@ -12,10 +12,10 @@ const pains = [
       "For the best protection, we recommend professional packaging. Shipments packed by customers may have limited eligibility for damage claims depending on the carrier's policies. All claims are subject to the carrier's terms and conditions.",
   },
   {
-    emoji: "🚗",
-    title: "Running Across Town",
+    emoji: "🏪",
+    title: "More Done in One Friendly Stop",
     description:
-      "Shipping here, printing there, mailbox somewhere else. Three separate stops for what should take twenty minutes.",
+      "Bring in a package, a print job, or a mailbox question. We'll do our best to help you take care of it here on Valley Avenue.",
   },
 ];
 
@@ -25,9 +25,9 @@ export default function Problem() {
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-12 space-y-3">
           <h2 className="text-3xl sm:text-4xl font-bold text-navy-900 dark:text-white">
-            Shipping Shouldn&apos;t Be This Hard
+            Shipping Help, Right Around the Corner
           </h2>
-          <p className="text-gray-500 dark:text-zinc-400">Sound familiar?</p>
+          <p className="text-gray-500 dark:text-zinc-400">We make it easy — no guessing, no runaround.</p>
         </div>
 
         <div className="grid sm:grid-cols-3 gap-6">
@@ -46,8 +46,7 @@ export default function Problem() {
         </div>
 
         <p className="mt-10 text-center text-base font-semibold text-amber-600 dark:text-amber-400">
-          We built Winchester Pack &amp; Ship to fix all of this. One store.
-          Every service. One stop. Done right.
+          One welcoming store on Valley Avenue. Every service you need. Walk in anytime.
         </p>
       </div>
     </section>
