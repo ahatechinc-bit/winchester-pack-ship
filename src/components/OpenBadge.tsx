@@ -8,7 +8,7 @@ function getIsOpen(): boolean {
   const day = et.getDay(); // 0=Sun … 6=Sat
   const mins = et.getHours() * 60 + et.getMinutes();
   if (day >= 1 && day <= 5) return mins >= 600 && mins < 1080; // Mon–Fri 10am–6pm
-  if (day === 6) return mins >= 600 && mins < 840;              // Sat 10am–2pm
+  if (day === 6) return mins >= 720 && mins < 960;              // Sat 12pm–4pm
   return false;
 }
 

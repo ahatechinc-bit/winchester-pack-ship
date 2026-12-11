@@ -7,7 +7,7 @@ export default function UrgencyStrip() {
         </span>
         <span className="hidden sm:block text-zinc-700">|</span>
         <span className="flex items-center gap-2">
-          🕙 <span>Open Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 10am–2pm</span>
+          🕙 <span>Open Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 12pm–4pm</span>
         </span>
       </div>
       <p className="mx-auto max-w-6xl text-center text-[10px] text-zinc-700 mt-1">

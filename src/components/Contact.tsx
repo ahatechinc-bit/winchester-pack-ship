@@ -71,7 +71,7 @@ export default function Contact() {
                 { icon: "📞", label: "Phone", value: "(540) 694-7447\n540-694-SHIP", href: "tel:+15406947447" },
                 { icon: "✉️", label: "Email", value: "hello@winchesterpackandship.com", href: "mailto:hello@winchesterpackandship.com" },
                 { icon: "📠", label: "eFax", value: "(540) 694-3094", href: null },
-                { icon: "🕐", label: "Hours", value: "Mon – Fri  10am – 6pm\nSat  10am – 2pm  ·  Sun  Closed", href: null },
+                { icon: "🕐", label: "Hours", value: "Mon – Fri  10am – 6pm\nSat  12pm – 4pm  ·  Sun  Closed", href: null },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-3">
                   <span className="text-base mt-0.5 shrink-0">{item.icon}</span>

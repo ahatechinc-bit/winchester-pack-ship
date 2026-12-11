@@ -3,7 +3,7 @@ const steps = [
     number: "1",
     title: "Walk In With Your Item",
     description:
-      "Bring it packed or unpacked — no appointment needed. We're open Monday through Friday 10 AM to 6 PM, and Saturday 10 AM to 2 PM.",
+      "Bring it packed or unpacked — no appointment needed. We're open Monday through Friday 10 AM to 6 PM, and Saturday 12 PM to 4 PM.",
   },
   {
     number: "2",
