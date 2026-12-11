@@ -7,7 +7,6 @@ import Services from "@/components/Services";
 import HowItWorks from "@/components/HowItWorks";
 import Guarantees from "@/components/Guarantees";
 import About from "@/components/About";
-import Reviews from "@/components/Reviews";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/Contact";
 import FinalCTA from "@/components/FinalCTA";
@@ -157,7 +156,6 @@ export default function Home() {
         <HowItWorks />
         <Guarantees />
         <About />
-        <Reviews />
         <FAQ />
         <Contact />
         <FinalCTA />

@@ -41,13 +41,6 @@ const services: Service[] = [
     link: "/mailbox-rental",
   },
   {
-    icon: "💻",
-    title: "Virtual Mailbox",
-    description:
-      "Get a real street address you can use anywhere. We scan and email your mail so you can manage it from anywhere in the world.",
-    link: "/business-services",
-  },
-  {
     icon: "🗃️",
     title: "Supplies & More",
     description:

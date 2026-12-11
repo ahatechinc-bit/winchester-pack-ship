@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     "passport photos Winchester VA",
     "document shredding Winchester VA",
     "business mailbox Winchester VA",
-    "virtual mailbox Winchester VA",
     "notary public Winchester VA",
     "fax and copy Winchester VA",
     "business center Winchester VA",

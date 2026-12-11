@@ -13,15 +13,9 @@ const guarantees = [
   },
   {
     icon: "⚡",
-    title: "Same-Day Shipping",
+    title: "Same-Day Shipping*",
     description:
-      "Drop off by 3 PM and your package ships today. You get a tracking number before you walk out the door.",
-  },
-  {
-    icon: "📦",
-    title: "Free Packing Materials",
-    description:
-      "Box, bubble wrap, and tape are included when you ship with us. No hidden fees, no surprises at the register.",
+      "Drop off by 3 PM and your package ships today. You get a tracking number before you walk out the door. *Subject to carrier timing.",
   },
 ];
 
@@ -38,7 +32,7 @@ export default function Guarantees() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {guarantees.map((g) => (
             <div
               key={g.title}

@@ -26,13 +26,6 @@ const content: Record<TabId, { icon: string; title: string; description: string;
       cta: { label: "Inquire Now →", href: "/mailbox-rental" },
     },
     {
-      icon: "💻",
-      title: "Virtual Mailbox",
-      description:
-        "Manage your mail from anywhere. We receive, scan, and email your mail so you can view it on your phone or computer — no need to visit the store.",
-      price: "Ask in store",
-    },
-    {
       icon: "📦",
       title: "Package Acceptance",
       description:
