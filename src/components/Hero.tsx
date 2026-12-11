@@ -1,19 +1,67 @@
+"use client";
+
 import Image from "next/image";
+import { useState, useEffect } from "react";
+
+const photos = [
+  { src: "/images/exterior.jpg",     alt: "Winchester Pack & Ship — full building exterior" },
+  { src: "/images/evening1.jpg",     alt: "Winchester Pack & Ship — evening storefront" },
+  { src: "/images/counter.jpg",      alt: "Winchester Pack & Ship — front counter" },
+  { src: "/images/evening2.jpg",     alt: "Winchester Pack & Ship — evening lit sign" },
+  { src: "/images/exterior-day.jpg", alt: "Winchester Pack & Ship — daytime storefront" },
+];
 
 export default function Hero() {
+  const [current, setCurrent] = useState(0);
+  const [prev, setPrev] = useState<number | null>(null);
+  const [fading, setFading] = useState(false);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setPrev(current);
+      setFading(true);
+      setCurrent((c) => (c + 1) % photos.length);
+      setTimeout(() => { setPrev(null); setFading(false); }, 1000);
+    }, 5000);
+    return () => clearInterval(id);
+  }, [current]);
+
+  function goTo(i: number) {
+    if (i === current) return;
+    setPrev(current);
+    setFading(true);
+    setCurrent(i);
+    setTimeout(() => { setPrev(null); setFading(false); }, 1000);
+  }
+
   return (
     <section className="relative flex flex-col items-center justify-center min-h-screen px-6 text-center overflow-hidden">
-      {/* Background photo */}
+      {/* Previous photo (fades out) */}
+      {prev !== null && (
+        <Image
+          key={`prev-${prev}`}
+          src={photos[prev].src}
+          alt={photos[prev].alt}
+          fill
+          className="object-cover object-center -z-20 transition-opacity duration-1000"
+          style={{ opacity: fading ? 0 : 1 }}
+          priority
+        />
+      )}
+
+      {/* Current photo (fades in) */}
       <Image
-        src="/images/exterior.jpg"
-        alt="Winchester Pack & Ship storefront"
+        key={`curr-${current}`}
+        src={photos[current].src}
+        alt={photos[current].alt}
         fill
-        className="object-cover object-center -z-20"
+        className="object-cover object-center -z-20 transition-opacity duration-1000"
+        style={{ opacity: fading ? 0 : 1 }}
         priority
-        quality={85}
       />
-      {/* Dark overlay so text stays readable */}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-navy-950/75" />
+
+      {/* Dark overlay */}
+      <div aria-hidden className="absolute inset-0 -z-10 bg-navy-950/72" />
 
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -25,7 +73,6 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Brand name */}
         <div className="space-y-1">
           <p className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-none">
             Winchester
@@ -35,7 +82,6 @@ export default function Hero() {
           </p>
         </div>
 
-        {/* Divider */}
         <div className="flex items-center justify-center gap-4">
           <div className="h-px w-16 bg-white/20" />
           <span className="text-xs font-semibold uppercase tracking-widest text-white/50">Winchester, VA</span>
@@ -71,10 +117,20 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-white/40 text-xs">
-        <span>Scroll</span>
-        <span className="animate-bounce">↓</span>
+      {/* Dot indicators */}
+      <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3">
+        <div className="flex gap-2">
+          {photos.map((_, i) => (
+            <button
+              key={i}
+              onClick={() => goTo(i)}
+              aria-label={`Show photo ${i + 1}`}
+              className={`h-1.5 rounded-full transition-all duration-300 ${
+                i === current ? "w-6 bg-amber-400" : "w-1.5 bg-white/40 hover:bg-white/70"
+              }`}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );
