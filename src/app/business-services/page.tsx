@@ -22,7 +22,7 @@ const content: Record<TabId, { icon: string; title: string; description: string;
       title: "Private Mailbox Rental",
       description:
         "Get a real street address you can use for personal or business mail. Available in small, medium, and large box sizes. Secure, private, and always accessible.",
-      price: "Starting at $22/mo",
+      price: "Starting at $25/mo",
       cta: { label: "Inquire Now →", href: "/mailbox-rental" },
     },
     {
