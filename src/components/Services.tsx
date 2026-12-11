@@ -41,6 +41,12 @@ const services: Service[] = [
     link: "/mailbox-rental",
   },
   {
+    icon: "📮",
+    title: "Stamps",
+    description:
+      "We carry stamps in-store. Pick some up while you drop off a package — no extra trip to the post office needed.",
+  },
+  {
     icon: "🗃️",
     title: "Supplies & More",
     description:
