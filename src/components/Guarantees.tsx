@@ -1,15 +1,15 @@
 const guarantees = [
   {
     icon: "🛡️",
-    title: "We Pack It, We Back It",
+    title: "Professional Packing, Handled with Care",
     description:
-      "If we pack your shipment and it arrives damaged, we handle the claim for you — start to finish. No runaround.",
+      "If we pack your shipment and it arrives damaged, we'll work with you on the claim process — start to finish. No runaround.",
   },
   {
     icon: "💰",
-    title: "Best Rate, Every Time",
+    title: "We Compare Rates for You",
     description:
-      "We find the best shipping option for every package. You see every price. You pick the best one. No guessing, no overpaying.",
+      "We look up options across carriers so you can see the prices and choose what works best for your budget and timeline.",
   },
   {
     icon: "⚡",
@@ -25,10 +25,10 @@ export default function Guarantees() {
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-12 space-y-3">
           <p className="text-xs font-semibold uppercase tracking-widest text-amber-600 dark:text-amber-400">
-            Our Promise
+            How We Work
           </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-navy-900 dark:text-white">
-            Our Guarantees. No Fine Print.
+            Clear Options. Helpful Support.
           </h2>
         </div>
 

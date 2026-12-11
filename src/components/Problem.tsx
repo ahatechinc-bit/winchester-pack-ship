@@ -46,7 +46,7 @@ export default function Problem() {
         </div>
 
         <p className="mt-10 text-center text-base font-semibold text-amber-600 dark:text-amber-400">
-          One welcoming store on Valley Avenue. Every service you need. Walk in anytime.
+          We&apos;ll do our best to help you take care of it here in one friendly stop.
         </p>
       </div>
     </section>
