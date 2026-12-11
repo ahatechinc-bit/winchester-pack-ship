@@ -13,9 +13,9 @@ const pains = [
   },
   {
     emoji: "🏪",
-    title: "More Done in One Friendly Stop",
+    title: "Bring in a package, a print job or a mailbox question.",
     description:
-      "Bring in a package, a print job, or a mailbox question. We'll do our best to help you take care of it here on Valley Avenue.",
+      "We'll do our best to help you take care of it here in one friendly stop.",
   },
 ];
 
