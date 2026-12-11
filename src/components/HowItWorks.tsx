@@ -13,9 +13,9 @@ const steps = [
   },
   {
     number: "3",
-    title: "It Ships Today",
+    title: "It Ships Today*",
     description:
-      "Drop off by 3 PM and it goes out the same day. You get a tracking number before you leave the store.",
+      "Drop off by 3 PM and it goes out the same day. You get a tracking number before you leave the store. *Subject to carrier pickup schedules.",
   },
 ];
 

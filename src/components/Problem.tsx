@@ -7,9 +7,9 @@ const pains = [
   },
   {
     emoji: "📦",
-    title: "Damaged & No Recourse",
+    title: "Packaging & Shipping Disclaimer",
     description:
-      "You packed it yourself, it arrived broken, and now you're on your own. Time and money down the drain.",
+      "For the best protection, we recommend professional packaging. Shipments packed by customers may have limited eligibility for damage claims depending on the carrier's policies. All claims are subject to the carrier's terms and conditions.",
   },
   {
     emoji: "🚗",

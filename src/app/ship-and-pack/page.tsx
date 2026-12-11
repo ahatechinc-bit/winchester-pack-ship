@@ -264,7 +264,7 @@ export default function ShipAndPackPage() {
         <section className="py-14 px-6 bg-navy-50 dark:bg-navy-900 border-t border-navy-200 dark:border-navy-700">
           <div className="mx-auto max-w-5xl grid sm:grid-cols-3 gap-6 text-center">
             {[
-              { icon: "📍", title: "Drop Off by 3 PM", desc: "Packages dropped off by 3 PM ship out the same day." },
+              { icon: "📍", title: "Drop Off by 3 PM", desc: "Packages dropped off by 3 PM ship out the same day, subject to carrier pickup schedules." },
               { icon: "📊", title: "We Compare Rates", desc: "We find the best service level for your budget and delivery timeline — no guessing." },
               { icon: "🛡️", title: "Packed to Protect", desc: "Items we pack are packed right. If it breaks in transit after we pack it, we stand behind our work." },
             ].map((p) => (

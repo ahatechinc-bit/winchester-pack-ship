@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Ship & Pack | USPS Shipping & Packing Services in Winchester, VA",
   description:
-    "Authorized USPS shipping in Winchester, VA. Priority Mail, Express Mail, Ground Advantage, international shipping, and certified mail. Professional packing services. Drop off by 3 PM — ships same day.",
+    "Authorized USPS shipping in Winchester, VA. Priority Mail, Express Mail, Ground Advantage, international shipping, and certified mail. Professional packing services. Drop off by 3 PM — same-day shipping subject to carrier schedules.",
   keywords: [
     "USPS shipping Winchester VA",
     "ship packages Winchester VA",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ship & Pack | USPS Shipping & Packing in Winchester, VA",
     description:
-      "Authorized USPS shipping center in Winchester, VA. Priority Mail, Express, Ground, and international options. Professional packing. Drop off by 3 PM — ships today.",
+      "Authorized USPS shipping center in Winchester, VA. Priority Mail, Express, Ground, and international options. Professional packing. Drop off by 3 PM — same-day shipping subject to carrier schedules.",
     url: "https://winchesterpackandship.com/ship-and-pack",
   },
 };

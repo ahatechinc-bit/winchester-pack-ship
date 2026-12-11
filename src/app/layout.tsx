@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Local & family owned shipping store in Winchester, VA. Professional packing, printing, private mailbox rental, and shipping services. Drop off by 3 PM — ships today.",
+    "Local & family owned shipping store in Winchester, VA. Professional packing, printing, private mailbox rental, and shipping services. Drop off by 3 PM — same-day shipping subject to carrier schedules.",
 
   keywords: [
     "shipping services Winchester VA",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     siteName: "Winchester Pack & Ship",
     title: "Winchester Pack & Ship | Shipping, Printing & Mailbox Services",
     description:
-      "Local shipping, packing, printing, and mailbox services in Winchester, VA. Drop off by 3 PM — ships today.",
+      "Local shipping, packing, printing, and mailbox services in Winchester, VA. Drop off by 3 PM — same-day shipping subject to carrier schedules.",
     images: [
       {
         url: "/logo.png",
