@@ -48,9 +48,9 @@ const services: Service[] = [
   },
   {
     icon: "🗃️",
-    title: "Supplies & More",
+    title: "Boxes & Packing Supplies",
     description:
-      "Boxes, bubble wrap, tape, packing peanuts, and more available in-store. Everything you need to ship safely.",
+      "Boxes in all sizes, bubble wrap, packing peanuts, tape, and more — available for purchase in-store. Everything you need to pack and ship safely.",
   },
 ];
 

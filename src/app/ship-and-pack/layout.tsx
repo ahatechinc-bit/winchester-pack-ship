@@ -19,6 +19,23 @@ export const metadata: Metadata = {
     "flat rate shipping Winchester VA",
     "shipping store Winchester VA",
     "professional packing Winchester VA",
+    // Boxes & supplies
+    "boxes for sale Winchester VA",
+    "buy moving boxes Winchester VA",
+    "packing supplies Winchester VA",
+    "bubble wrap Winchester VA",
+    "packing peanuts Winchester VA",
+    "shipping boxes Winchester VA",
+    "packaging materials Winchester VA",
+    "where to buy boxes Winchester VA",
+    // Nearby areas
+    "shipping store Stephens City VA",
+    "shipping store Middletown VA",
+    "shipping store Front Royal VA",
+    "shipping store Martinsburg WV",
+    "shipping store Inwood WV",
+    "pack and ship Berryville VA",
+    "shipping Frederick County VA",
   ],
   alternates: {
     canonical: "https://winchesterpackandship.com/ship-and-pack",
