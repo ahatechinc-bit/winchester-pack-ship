@@ -3,12 +3,28 @@
 import Image from "next/image";
 import { useState, useEffect } from "react";
 
-const photos = [
-  { src: "/images/exterior.jpg",     alt: "Winchester Pack & Ship — full building exterior" },
-  { src: "/images/evening1.jpg",     alt: "Winchester Pack & Ship — evening storefront" },
-  { src: "/images/counter.jpg",      alt: "Winchester Pack & Ship — front counter" },
-  { src: "/images/evening2.jpg",     alt: "Winchester Pack & Ship — evening lit sign" },
-  { src: "/images/exterior-day.jpg", alt: "Winchester Pack & Ship — daytime storefront" },
+type Slide =
+  | { kind: "photo"; src: string; alt: string }
+  | { kind: "holiday"; emoji: string; heading: string; sub: string; gradient: string };
+
+const slides: Slide[] = [
+  { kind: "photo", src: "/images/exterior.jpg",     alt: "Winchester Pack & Ship — full building exterior" },
+  { kind: "photo", src: "/images/evening1.jpg",     alt: "Winchester Pack & Ship — evening storefront" },
+  { kind: "holiday",
+    emoji: "🎄",
+    heading: "Happy Holidays from Winchester Pack & Ship!",
+    sub: "Christmas Eve Dec 24: 10am–2pm  ·  Dec 25–26: Closed\nNew Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed",
+    gradient: "from-red-950 via-green-950 to-navy-950",
+  },
+  { kind: "photo", src: "/images/counter.jpg",      alt: "Winchester Pack & Ship — front counter" },
+  { kind: "photo", src: "/images/evening2.jpg",     alt: "Winchester Pack & Ship — evening lit sign" },
+  { kind: "holiday",
+    emoji: "🎊",
+    heading: "Happy New Year from Winchester Pack & Ship!",
+    sub: "New Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed\nBack to regular hours Jan 3rd — Mon–Fri 10am–6pm",
+    gradient: "from-navy-950 via-amber-950 to-navy-950",
+  },
+  { kind: "photo", src: "/images/exterior-day.jpg", alt: "Winchester Pack & Ship — daytime storefront" },
 ];
 
 export default function Hero() {
@@ -20,7 +36,7 @@ export default function Hero() {
     const id = setInterval(() => {
       setPrev(current);
       setFading(true);
-      setCurrent((c) => (c + 1) % photos.length);
+      setCurrent((c) => (c + 1) % slides.length);
       setTimeout(() => { setPrev(null); setFading(false); }, 1000);
     }, 5000);
     return () => clearInterval(id);
@@ -34,34 +50,62 @@ export default function Hero() {
     setTimeout(() => { setPrev(null); setFading(false); }, 1000);
   }
 
-  return (
-    <section className="relative flex flex-col items-center justify-center min-h-screen px-6 text-center overflow-hidden">
-      {/* Previous photo (fades out) */}
-      {prev !== null && (
+  function renderBackground(idx: number, isCurrent: boolean) {
+    const slide = slides[idx];
+    const opacity = fading ? 0 : 1;
+    if (slide.kind === "photo") {
+      return (
         <Image
-          key={`prev-${prev}`}
-          src={photos[prev].src}
-          alt={photos[prev].alt}
+          key={`${isCurrent ? "curr" : "prev"}-${idx}`}
+          src={slide.src}
+          alt={slide.alt}
           fill
           className="object-cover object-center -z-20 transition-opacity duration-1000"
-          style={{ opacity: fading ? 0 : 1 }}
+          style={{ opacity }}
           priority
         />
-      )}
+      );
+    }
+    return (
+      <div
+        key={`${isCurrent ? "curr" : "prev"}-${idx}`}
+        className={`absolute inset-0 -z-20 bg-gradient-to-br ${slide.gradient} transition-opacity duration-1000`}
+        style={{ opacity }}
+        aria-hidden
+      />
+    );
+  }
 
-      {/* Current photo (fades in) */}
-      <Image
-        key={`curr-${current}`}
-        src={photos[current].src}
-        alt={photos[current].alt}
-        fill
-        className="object-cover object-center -z-20 transition-opacity duration-1000"
-        style={{ opacity: fading ? 0 : 1 }}
-        priority
+  return (
+    <section className="relative flex flex-col items-center justify-center min-h-screen px-6 text-center overflow-hidden">
+      {/* Previous slide (fades out) */}
+      {prev !== null && renderBackground(prev, false)}
+
+      {/* Current slide (fades in) */}
+      {renderBackground(current, true)}
+
+      {/* Dark overlay — lighter on holiday slides */}
+      <div
+        aria-hidden
+        className={`absolute inset-0 -z-10 transition-colors duration-1000 ${
+          slides[current].kind === "holiday" ? "bg-black/50" : "bg-navy-950/72"
+        }`}
       />
 
-      {/* Dark overlay */}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-navy-950/72" />
+      {/* Holiday slide overlay text */}
+      {slides[current].kind === "holiday" && (
+        <div className="absolute inset-0 flex flex-col items-center justify-end pb-48 px-6 pointer-events-none">
+          <div className="text-center space-y-3 max-w-xl">
+            <p className="text-5xl">{(slides[current] as Extract<Slide, { kind: "holiday" }>).emoji}</p>
+            <p className="text-xl sm:text-2xl font-bold text-white leading-snug">
+              {(slides[current] as Extract<Slide, { kind: "holiday" }>).heading}
+            </p>
+            <p className="text-sm text-white/80 whitespace-pre-line leading-relaxed">
+              {(slides[current] as Extract<Slide, { kind: "holiday" }>).sub}
+            </p>
+          </div>
+        </div>
+      )}
 
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="flex flex-wrap items-center justify-center gap-3">
@@ -120,7 +164,7 @@ export default function Hero() {
       {/* Dot indicators */}
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3">
         <div className="flex gap-2">
-          {photos.map((_, i) => (
+          {slides.map((_, i) => (
             <button
               key={i}
               onClick={() => goTo(i)}

@@ -4,12 +4,26 @@ import { useEffect, useState } from "react";
 
 type StoreStatus = { open: true; closeTime: string } | { open: false };
 
-function getStatus(): StoreStatus {
-  const now = new Date();
-  const et = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
-  const day = et.getDay();
-  const mins = et.getHours() * 60 + et.getMinutes();
+// Returns [month (1-12), day] in Eastern time
+function getEasternDate(): [number, number, number, number] {
+  const et = new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
+  return [et.getMonth() + 1, et.getDate(), et.getHours() * 60 + et.getMinutes(), et.getDay()];
+}
 
+function getStatus(): StoreStatus {
+  const [month, date, mins, day] = getEasternDate();
+
+  // Holiday overrides
+  if (month === 12 && date === 24) {
+    return mins >= 600 && mins < 840 ? { open: true, closeTime: "2 PM" } : { open: false };
+  }
+  if (month === 12 && (date === 25 || date === 26)) return { open: false };
+  if (month === 12 && date === 31) {
+    return mins >= 600 && mins < 840 ? { open: true, closeTime: "2 PM" } : { open: false };
+  }
+  if (month === 1 && (date === 1 || date === 2)) return { open: false };
+
+  // Regular hours
   if (day >= 1 && day <= 5 && mins >= 600 && mins < 1080) return { open: true, closeTime: "6 PM" };
   if (day === 6 && mins >= 720 && mins < 960)              return { open: true, closeTime: "4 PM" };
   return { open: false };
