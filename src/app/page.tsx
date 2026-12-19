@@ -121,7 +121,7 @@ const faqSchema = {
       name: "What are your hours?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We're open Monday through Friday 10 AM to 6 PM, and Saturday 12 PM to 4 PM. We are closed on Sundays.",
+        text: "We're open Monday through Friday 10 AM to 6 PM, and Saturday 11 AM to 3 PM. We are closed on Sundays.",
       },
     },
     {

@@ -25,7 +25,7 @@ function getStatus(): StoreStatus {
 
   // Regular hours
   if (day >= 1 && day <= 5 && mins >= 600 && mins < 1080) return { open: true, closeTime: "6 PM" };
-  if (day === 6 && mins >= 720 && mins < 960)              return { open: true, closeTime: "4 PM" };
+  if (day === 6 && mins >= 660 && mins < 900)              return { open: true, closeTime: "3 PM" };
   return { open: false };
 }
 
