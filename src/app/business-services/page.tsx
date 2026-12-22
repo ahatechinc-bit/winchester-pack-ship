@@ -32,13 +32,6 @@ const content: Record<TabId, { icon: string; title: string; description: string;
         "We accept packages on your behalf from any carrier and hold them securely until you pick them up. Never miss a delivery again.",
       price: "Included with mailbox",
     },
-    {
-      icon: "✈️",
-      title: "Mail Forwarding",
-      description:
-        "Traveling or relocated? We'll forward your mail to any address — locally or anywhere in the world. Flexible forwarding schedules available.",
-      price: "Ask in store",
-    },
   ],
 
   notary: [
@@ -225,7 +218,7 @@ export default function BusinessServicesPage() {
             </div>
 
             {/* Tab content */}
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div className={`grid sm:grid-cols-2 gap-5 ${content[activeTab].length > 2 ? "lg:grid-cols-4" : "max-w-3xl mx-auto"}`}>
               {content[activeTab].map((item) => (
                 <div
                   key={item.title}

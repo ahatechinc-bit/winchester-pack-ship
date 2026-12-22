@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     "mailbox services Winchester VA",
     "rent a mailbox Winchester VA",
     "personal mailbox Winchester VA",
-    "mail forwarding Winchester VA",
     "package receiving Winchester VA",
     "mailbox plans Winchester VA",
     "mailbox 22601",
