@@ -1,34 +1,28 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { easternNow, getSeason, type Season } from "@/lib/season";
 
-const HOLIDAY_KEY  = "holiday-hours-banner-dismissed";
 const NOW_OPEN_KEY = "now-open-banner-dismissed";
-
-function isHolidayPeriod(): boolean {
-  const et = new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
-  const m = et.getMonth(); // 0-indexed
-  const d = et.getDate();
-  const y = et.getFullYear();
-  // Dec 17 through Jan 2 (of the following year)
-  if (m === 11 && d >= 17) return true;
-  if (m === 0  && d <= 2  && y >= 2027) return true;
-  return false;
-}
 
 export default function NowOpenBanner() {
   const [visible, setVisible] = useState(false);
-  const [holiday, setHoliday] = useState(false);
+  const [holiday, setHoliday] = useState<Season>(null);
+  const [dismissKey, setDismissKey] = useState(NOW_OPEN_KEY);
 
   useEffect(() => {
-    const h = isHolidayPeriod();
-    setHoliday(h);
-    const key = h ? HOLIDAY_KEY : NOW_OPEN_KEY;
+    const now = easternNow();
+    const season = getSeason(now);
+    // The Christmas banner starts Dec 17, later than the snow
+    const active = season === "christmas" && now.getDate() < 17 ? null : season;
+    const key = active ? `${active}-hours-banner-dismissed` : NOW_OPEN_KEY;
+    setHoliday(active);
+    setDismissKey(key);
     if (!localStorage.getItem(key)) setVisible(true);
   }, []);
 
   function dismiss() {
-    localStorage.setItem(holiday ? HOLIDAY_KEY : NOW_OPEN_KEY, "1");
+    localStorage.setItem(dismissKey, "1");
     setVisible(false);
   }
 
@@ -39,16 +33,12 @@ export default function NowOpenBanner() {
       <div className="relative z-50 bg-red-900 dark:bg-red-950 text-white px-4 py-2.5">
         <div className="mx-auto max-w-6xl flex items-start sm:items-center justify-between gap-2">
           <div className="flex items-start sm:items-center gap-2 flex-1 min-w-0">
-            <span className="text-lg shrink-0 mt-0.5 sm:mt-0">🎄</span>
+            <span className="text-lg shrink-0 mt-0.5 sm:mt-0">{holiday === "christmas" ? "🎄" : "🎊"}</span>
             <p className="text-xs sm:text-sm text-left">
               <span className="text-amber-300 font-bold">Holiday Hours — </span>
               <span className="font-medium">
-                Christmas Eve Dec 24: 10am–2pm
-                <span className="hidden sm:inline"> · Dec 25–26: Closed</span>
-                <span className="sm:hidden">, Dec 25–26 Closed</span>
-                {" "}· New Year's Eve Dec 31: 10am–2pm
-                <span className="hidden sm:inline"> · Jan 1–2: Closed</span>
-                <span className="sm:hidden">, Jan 1–2 Closed</span>
+                {holiday === "christmas" && "Christmas Eve Dec 24: 10am–2pm · Dec 25–26: Closed · "}
+                New Year&apos;s Eve Dec 31: 10am–2pm · Jan 1–2: Closed
               </span>
             </p>
           </div>

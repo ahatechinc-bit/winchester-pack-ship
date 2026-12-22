@@ -46,8 +46,8 @@ const localBusinessSchema = {
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Saturday"],
-      opens: "11:00",
-      closes: "15:00",
+      opens: "10:00",
+      closes: "16:00",
     },
   ],
   hasOfferCatalog: {
@@ -121,7 +121,7 @@ const faqSchema = {
       name: "What are your hours?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We're open Monday through Friday 9 AM to 6 PM, and Saturday 11 AM to 3 PM. We are closed on Sundays.",
+        text: "We're open Monday through Friday 9 AM to 6 PM, and Saturday 10 AM to 4 PM. We are closed on Sundays.",
       },
     },
     {

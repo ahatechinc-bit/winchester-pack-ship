@@ -45,3 +45,18 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+.holiday-particle {
+  position: absolute;
+  top: -5vh;
+  opacity: 0.8;
+  animation: holiday-fall linear infinite;
+}
+
+@keyframes holiday-fall {
+  to { transform: translate3d(30px, 110vh, 0) rotate(540deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .holiday-effects { display: none; }
+}

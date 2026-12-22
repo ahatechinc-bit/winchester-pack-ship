@@ -2,35 +2,45 @@
 
 import Image from "next/image";
 import { useState, useEffect } from "react";
+import { getSeason, type Season } from "@/lib/season";
 
 type Slide =
   | { kind: "photo"; src: string; alt: string }
-  | { kind: "holiday"; emoji: string; heading: string; sub: string; gradient: string };
+  | { kind: "holiday"; gradient: string };
 
-const slides: Slide[] = [
+const photos: Slide[] = [
   { kind: "photo", src: "/images/exterior.jpg",     alt: "Winchester Pack & Ship — full building exterior" },
   { kind: "photo", src: "/images/evening1.jpg",     alt: "Winchester Pack & Ship — evening storefront" },
-  { kind: "holiday",
-    emoji: "🎄",
-    heading: "Happy Holidays from Winchester Pack & Ship!",
-    sub: "Christmas Eve Dec 24: 10am–2pm  ·  Dec 25–26: Closed\nNew Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed",
-    gradient: "from-red-950 via-green-950 to-navy-950",
-  },
   { kind: "photo", src: "/images/counter.jpg",      alt: "Winchester Pack & Ship — front counter" },
   { kind: "photo", src: "/images/evening2.jpg",     alt: "Winchester Pack & Ship — evening lit sign" },
-  { kind: "holiday",
-    emoji: "🎊",
-    heading: "Happy New Year from Winchester Pack & Ship!",
-    sub: "New Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed\nBack to regular hours Jan 3rd — Mon–Fri 9am–6pm",
-    gradient: "from-navy-950 via-amber-950 to-navy-950",
-  },
   { kind: "photo", src: "/images/exterior-day.jpg", alt: "Winchester Pack & Ship — daytime storefront" },
 ];
+
+const holidays = {
+  christmas: {
+    gradient: "from-red-900 via-green-950 to-navy-950",
+    heading: "🎄 Merry Christmas & Happy Holidays!",
+    sub: "Christmas Eve 10am–2pm · Closed Dec 25–26",
+  },
+  newyear: {
+    gradient: "from-navy-950 via-amber-900 to-navy-950",
+    heading: "🎊 Happy New Year!",
+    sub: "Dec 31: 10am–2pm · Closed Jan 1–2 · Regular hours resume Monday, Jan 4",
+  },
+};
 
 export default function Hero() {
   const [current, setCurrent] = useState(0);
   const [prev, setPrev] = useState<number | null>(null);
   const [fading, setFading] = useState(false);
+  const [season, setSeason] = useState<Season>(null);
+
+  const holiday = season ? holidays[season] : null;
+  const slides: Slide[] = holiday
+    ? [photos[0], { kind: "holiday", gradient: holiday.gradient }, ...photos.slice(1)]
+    : photos;
+
+  useEffect(() => setSeason(getSeason()), []);
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -40,7 +50,7 @@ export default function Hero() {
       setTimeout(() => { setPrev(null); setFading(false); }, 1000);
     }, 5000);
     return () => clearInterval(id);
-  }, [current]);
+  }, [current, slides.length]);
 
   function goTo(i: number) {
     if (i === current) return;
@@ -77,7 +87,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="relative flex flex-col items-center justify-center min-h-screen px-6 text-center overflow-hidden">
+    <section className="relative flex flex-col items-center justify-center min-h-screen px-6 pt-36 pb-24 text-center overflow-hidden">
       {/* Previous slide (fades out) */}
       {prev !== null && renderBackground(prev, false)}
 
@@ -88,26 +98,18 @@ export default function Hero() {
       <div
         aria-hidden
         className={`absolute inset-0 -z-10 transition-colors duration-1000 ${
-          slides[current].kind === "holiday" ? "bg-black/50" : "bg-navy-950/72"
+          slides[current].kind === "holiday" ? "bg-black/30" : "bg-navy-950/72"
         }`}
       />
 
-      {/* Holiday slide overlay text */}
-      {slides[current].kind === "holiday" && (
-        <div className="absolute inset-0 flex flex-col items-center justify-end pb-48 px-6 pointer-events-none">
-          <div className="text-center space-y-3 max-w-xl">
-            <p className="text-5xl">{(slides[current] as Extract<Slide, { kind: "holiday" }>).emoji}</p>
-            <p className="text-xl sm:text-2xl font-bold text-white leading-snug">
-              {(slides[current] as Extract<Slide, { kind: "holiday" }>).heading}
-            </p>
-            <p className="text-sm text-white/80 whitespace-pre-line leading-relaxed">
-              {(slides[current] as Extract<Slide, { kind: "holiday" }>).sub}
-            </p>
-          </div>
-        </div>
-      )}
-
       <div className="max-w-3xl mx-auto space-y-6">
+        {holiday && (
+          <div className="rounded-2xl border border-amber-300/40 bg-black/30 px-4 py-3 backdrop-blur-sm">
+            <p className="text-base sm:text-lg font-bold text-amber-300">{holiday.heading}</p>
+            <p className="text-xs sm:text-sm text-white/80">{holiday.sub}</p>
+          </div>
+        )}
+
         <div className="flex flex-wrap items-center justify-center gap-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/50 bg-amber-400/10 px-4 py-1.5 text-xs font-medium text-amber-300 uppercase tracking-widest backdrop-blur-sm">
             Local Shipping Experts
