@@ -21,7 +21,7 @@ const slides: Slide[] = [
   { kind: "holiday",
     emoji: "🎊",
     heading: "Happy New Year from Winchester Pack & Ship!",
-    sub: "New Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed\nBack to regular hours Jan 3rd — Mon–Fri 10am–6pm",
+    sub: "New Year's Eve Dec 31: 10am–2pm  ·  Jan 1–2: Closed\nBack to regular hours Jan 3rd — Mon–Fri 9am–6pm",
     gradient: "from-navy-950 via-amber-950 to-navy-950",
   },
   { kind: "photo", src: "/images/exterior-day.jpg", alt: "Winchester Pack & Ship — daytime storefront" },

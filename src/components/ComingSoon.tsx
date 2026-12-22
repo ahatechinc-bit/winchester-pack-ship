@@ -93,7 +93,7 @@ export default function ComingSoon() {
               </a>
             </div>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
-              Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 11am–3pm &nbsp;·&nbsp; Winchester, VA
+              Mon – Fri 9am–6pm &nbsp;·&nbsp; Sat 11am–3pm &nbsp;·&nbsp; Winchester, VA
             </p>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
               📍 2261 Valley Ave, Winchester, VA 22601
@@ -103,7 +103,7 @@ export default function ComingSoon() {
           {/* Mobile-only address + hours */}
           <div className="sm:hidden space-y-1">
             <p className="text-xs text-gray-400 dark:text-zinc-500">
-              Mon – Fri 10am–6pm &nbsp;·&nbsp; Sat 11am–3pm
+              Mon – Fri 9am–6pm &nbsp;·&nbsp; Sat 11am–3pm
             </p>
             <p className="text-xs text-gray-400 dark:text-zinc-500">
               📍 2261 Valley Ave, Winchester, VA 22601
